@@ -1,0 +1,9 @@
+from episodes import get_episodes
+from search import search_anime
+cookies = "__ddg1_=5q3OCc6VDufm5BXmbqua; __ddg2_=Z6NGqIwsJf7FKmn6; __ddg8_=bpDEZ8dEKgIENPad; __ddg9_=49.37.232.215; __ddg10_=1764170847; __ddgid_=MFlfBO1Ui7a47RHH;__ddgmark_=GUMZqHXG3sBos1g3; ann-fakesite=0; aud=jpn; av1=0; laravel_session=eyJpdiI6InFxS3lvblZFbGkxaGZiRHhMWlBzWXc9PSIsInZhbHVlIjoiR1VUTjRyeis1YnNOUEVHUlE1cmx6and6Y1hJaXNRYVE2QUV2QmtjcDIzY1V4NUo3MmxqZW8rK1NraEV4RFI0ZDhPZE53aVBZenl2emRNYVZXNXdsM0x6WDdXUGVSdjJqZ1Flc3lVUlRhQXdrM250ZkVaRS8wOTQ3cXZlUkZRRnYiLCJtYWMiOiI5ZDg0MGI4ZDlhOWMzYWE3MDAzMzdhZTEyYzc0NWNiMzA0MWVjYzhlN2ZkNTk2MTUzYjQxZjRjOTc3ZmFlYzFmIiwidGFnIjoiIn0%3D; latest=6358; res=1080; XSRF-TOKEN=eyJpdiI6IldUUmZ6SjNaRGphOTk2SWRYSEpRanc9PSIsInZhbHVlIjoiZExWMDVSa2E0T2ptNmJCK3A1bG1oSHFidEFqN2xBZlhaVjZHR0dPZXdvRXd0UkRINWttVEsxdUVvRjd0MUYzL2Z5cWV4R1FkWm1hdVlpTHQzUWlKc3pXa0pQMlBCTUNaZk1OMnZTcno0eTZEWUhOYWVDVzBGaTRtUFhGcDdsRS8iLCJtYWMiOiI5NjQ5MGIxODYyZjAyNGE4NTQ3ZTM0MzI4MGU2MTA4NTU1NGIyNjhmMzVjZDhkMGNlOWRmMzk5MjgxODY0MjNmIiwidGFnIjoiIn0%3D;"
+
+results = search_anime("naruto",cookies=cookies)
+anime_id = results[0]["id"]
+eps = get_episodes(anime_id, cookies=cookies)
+print(f"Total episodes: {len(eps)}")
+print(eps[:5])  # first 5 episodes
